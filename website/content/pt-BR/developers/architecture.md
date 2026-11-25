@@ -144,7 +144,7 @@ Suas principais responsabilidades são:
 
 A bridge pode usar um processo filho real `qwen --acp` em produção ou um canal
 em memória em testes. Consulte o
-[README do `@qwen-code/acp-bridge`](../../packages/acp-bridge/README.md) para
+[README do `@qwen-code/acp-bridge`](https://github.com/QwenLM/qwen-code/blob/main/packages/acp-bridge/README.md) para
 seus pontos de entrada públicos.
 
 ### Adaptadores SDK e UI
@@ -229,8 +229,8 @@ permanece o dono da execução ativa do agente.
 
 - [Documentação de desenvolvedor do daemon](./daemon/00-index.md)
 - [Protocolo HTTP do `qwen serve`](./qwen-serve-protocol.md)
-- [SDK TypeScript](../../packages/sdk-typescript/README.md)
-- [Bridge ACP](../../packages/acp-bridge/README.md)
+- [SDK TypeScript](https://github.com/QwenLM/qwen-code/blob/main/packages/sdk-typescript/README.md)
+- [Bridge ACP](https://github.com/QwenLM/qwen-code/blob/main/packages/acp-bridge/README.md)
 - [Guia do desenvolvedor de plugin de canal](./channel-plugins.md)
 - [Desenvolvimento de ferramentas](./tools/introduction.md)
 - [Testes de integração](./development/integration-tests.md)

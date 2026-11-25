@@ -155,4 +155,4 @@ npm run package:standalone -- \
 
 CLI는 Maven Central이 아닌 OSS/GitHub에서 다운로드합니다. SDK를 별도의 사용자 종속성으로 해결하지 않습니다. 실행 가능한 서버 JAR에 Java 종속성이 포함되어 있습니다. 런타임 자산은 첫 사용 다운로드가 성공하기 전에 정확한 CLI 릴리스에 대해 존재해야 합니다. 이 PR의 로컬 검증은 해당 자산을 게시하거나 프로덕션 릴리스 환경을 우회하지 않습니다.
 
-소유권 경계 및 검증 기준에 대한 이중 언어 [디자인](https://github.com/QwenLM/qwen-code/blob/main/docs/design/2026-10-20-managed-local-serve.md) 및 운영자 지향 MySQL 배포에 대한 [Java 서버 참조](../../packages/managed-agent-server/README.md)를 참조하십시오.
+소유권 경계 및 검증 기준에 대한 이중 언어 [디자인](https://github.com/QwenLM/qwen-code/blob/main/docs/design/2026-10-20-managed-local-serve.md) 및 운영자 지향 MySQL 배포에 대한 [Java 서버 참조](https://github.com/QwenLM/qwen-code/blob/main/packages/managed-agent-server/README.md)를 참조하십시오.

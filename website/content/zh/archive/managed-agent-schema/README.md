@@ -3,7 +3,7 @@
 
 这些文件描述了在源提交 `18f80f56666a347a2b67b2ef98099cc58356b253` 处已退役的 63 表数据库。它们仅作为历史参考，不在运行时和测试类路径中。已归档的 Java 迁移和升级凭证不会由新环境执行。
 
-唯一的活跃基线是 [`V1__managed_schema.sql`](../../../packages/managed-agent-server/src/main/resources/db/managed-schema/V1__managed_schema.sql)。Managed Server 和 Runtime Broker 消费同一个版本化资源，并要求数据库为空或具备经过结构验证的完整 32 表基线。旧版、不完整、外部或仅含历史的目录会在初始化写入之前被拒绝。重新初始化会验证目录；它不会回填或修复目录。
+唯一的活跃基线是 [`V1__managed_schema.sql`](https://github.com/QwenLM/qwen-code/blob/main/packages/managed-agent-server/src/main/resources/db/managed-schema/V1__managed_schema.sql)。Managed Server 和 Runtime Broker 消费同一个版本化资源，并要求数据库为空或具备经过结构验证的完整 32 表基线。旧版、不完整、外部或仅含历史的目录会在初始化写入之前被拒绝。重新初始化会验证目录；它不会回填或修复目录。
 
 不存在旧数据迁移或就地升级。保留旧环境和数据库用于历史读取，在切换前停止其新的准入并结算进行中的工作，仅在新环境中创建新的 Session。在新数据存在之后进行回滚时，必须保留这些记录并从新数据库中提供服务。
 

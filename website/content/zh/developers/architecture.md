@@ -112,7 +112,7 @@ flowchart TB
 - 发布有界的会话事件流；
 - 向宿主提供工作区文件系统接口。
 
-bridge 可以在生产中使用真实的 `qwen --acp` 子进程，或在测试中使用内存 channel。请参见 [`@qwen-code/acp-bridge` README](../../packages/acp-bridge/README.md) 了解其公共入口点。
+bridge 可以在生产中使用真实的 `qwen --acp` 子进程，或在测试中使用内存 channel。请参见 [`@qwen-code/acp-bridge` README](https://github.com/QwenLM/qwen-code/blob/main/packages/acp-bridge/README.md) 了解其公共入口点。
 
 ### SDK 与 UI 适配器
 
@@ -165,8 +165,8 @@ CLI 在构建运行时之前，从命令行参数、环境变量、用户设置�
 
 - [Daemon 开发者文档](./daemon/00-index.md)
 - [`qwen serve` HTTP 协议](./qwen-serve-protocol.md)
-- [TypeScript SDK](../../packages/sdk-typescript/README.md)
-- [ACP bridge](../../packages/acp-bridge/README.md)
+- [TypeScript SDK](https://github.com/QwenLM/qwen-code/blob/main/packages/sdk-typescript/README.md)
+- [ACP bridge](https://github.com/QwenLM/qwen-code/blob/main/packages/acp-bridge/README.md)
 - [Channel 插件开发者指南](./channel-plugins.md)
 - [工具开发](./tools/introduction.md)
 - [集成测试](./development/integration-tests.md)

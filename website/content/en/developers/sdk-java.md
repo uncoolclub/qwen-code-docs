@@ -385,4 +385,4 @@ A: Yes, use the `setEnv()` method in `TransportOptions` to pass environment vari
 
 ## License
 
-Apache-2.0 - see [LICENSE](../../LICENSE) for details.
+Apache-2.0 - see [LICENSE](https://github.com/QwenLM/qwen-code/blob/main/LICENSE) for details.

@@ -384,4 +384,4 @@ A: 可以，使用 `TransportOptions` 中的 `setEnv()` 方法将环境变量传
 
 ## 许可证
 
-Apache-2.0 - 详情请参见 [LICENSE](../../LICENSE)。
+Apache-2.0 - 详情请参见 [LICENSE](https://github.com/QwenLM/qwen-code/blob/main/LICENSE)。

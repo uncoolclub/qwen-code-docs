@@ -250,5 +250,5 @@ Assets nicht oder umgeht die Produktions-Release-Umgebung nicht.
 
 Siehe das zweisprachige [Design](https://github.com/QwenLM/qwen-code/blob/main/docs/design/2026-10-20-managed-local-serve.md) für
 Ownership-Grenzen und Validierungskriterien, und die
-[Java-Server-Referenz](../../packages/managed-agent-server/README.md) für
+[Java-Server-Referenz](https://github.com/QwenLM/qwen-code/blob/main/packages/managed-agent-server/README.md) für
 Operator-orientierte MySQL-Deployments.

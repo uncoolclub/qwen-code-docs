@@ -142,7 +142,7 @@ HTTP-демона. Варианты описаны в
 
 Бридж может использовать реальный дочерний процесс `qwen --acp` в продакшене
 или in-memory канал в тестах. См.
-[README `@qwen-code/acp-bridge`](../../packages/acp-bridge/README.md) для его
+[README `@qwen-code/acp-bridge`](https://github.com/QwenLM/qwen-code/blob/main/packages/acp-bridge/README.md) для его
 публичных точек входа.
 
 ### SDK и UI-адаптеры
@@ -225,8 +225,8 @@ CLI собирает эффективную конфигурацию из арг
 
 - [Документация демона для разработчиков](./daemon/00-index.md)
 - [HTTP-протокол `qwen serve`](./qwen-serve-protocol.md)
-- [TypeScript SDK](../../packages/sdk-typescript/README.md)
-- [ACP-бридж](../../packages/acp-bridge/README.md)
+- [TypeScript SDK](https://github.com/QwenLM/qwen-code/blob/main/packages/sdk-typescript/README.md)
+- [ACP-бридж](https://github.com/QwenLM/qwen-code/blob/main/packages/acp-bridge/README.md)
 - [Руководство разработчика плагинов каналов](./channel-plugins.md)
 - [Разработка инструментов](./tools/introduction.md)
 - [Интеграционное тестирование](./development/integration-tests.md)

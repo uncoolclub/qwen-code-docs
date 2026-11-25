@@ -381,4 +381,4 @@ R: Sim, use o método `setEnv()` em `TransportOptions` para passar variáveis de
 
 ## Licença
 
-Apache-2.0 - veja [LICENSE](../../LICENSE) para detalhes.
+Apache-2.0 - veja [LICENSE](https://github.com/QwenLM/qwen-code/blob/main/LICENSE) para detalhes.

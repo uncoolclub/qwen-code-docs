@@ -382,4 +382,4 @@ A: 네, `TransportOptions`에서 `setEnv()` 메서드를 사용하여 CLI 프로
 
 ## 라이선스
 
-Apache-2.0 - 자세한 내용은 [LICENSE](../../LICENSE)를 참조하세요.
+Apache-2.0 - 자세한 내용은 [LICENSE](https://github.com/QwenLM/qwen-code/blob/main/LICENSE)를 참조하세요.

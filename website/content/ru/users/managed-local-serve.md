@@ -256,5 +256,5 @@ SDK как отдельную зависимость пользователя: �
 
 Смотрите двуязычный [дизайн-документ](https://github.com/QwenLM/qwen-code/blob/main/docs/design/2026-10-20-managed-local-serve.md) для
 границ владения и критериев валидации, и
-[справочник Java-сервера](../../packages/managed-agent-server/README.md) для
+[справочник Java-сервера](https://github.com/QwenLM/qwen-code/blob/main/packages/managed-agent-server/README.md) для
 ориентированных на оператора развёртываний MySQL.

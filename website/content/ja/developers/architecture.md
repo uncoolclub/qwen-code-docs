@@ -112,7 +112,7 @@ flowchart TB
 - 有界セッションイベントストリームの公開。
 - ワークスペースファイルシステムインターフェースのホストへの提供。
 
-ブリッジは、本番環境では実際の `qwen --acp` 子プロセスを使用し、テストではインメモリチャネルを使用できます。公開エントリーポイントについては [`@qwen-code/acp-bridge` README](../../packages/acp-bridge/README.md) を参照してください。
+ブリッジは、本番環境では実際の `qwen --acp` 子プロセスを使用し、テストではインメモリチャネルを使用できます。公開エントリーポイントについては [`@qwen-code/acp-bridge` README](https://github.com/QwenLM/qwen-code/blob/main/packages/acp-bridge/README.md) を参照してください。
 
 ### SDK と UI アダプター
 
@@ -165,8 +165,8 @@ CLI は、ランタイムを構築する前に、コマンドライン引数、�
 
 - [デーモン開発者ドキュメント](./daemon/00-index.md)
 - [`qwen serve` HTTP プロトコル](./qwen-serve-protocol.md)
-- [TypeScript SDK](../../packages/sdk-typescript/README.md)
-- [ACP ブリッジ](../../packages/acp-bridge/README.md)
+- [TypeScript SDK](https://github.com/QwenLM/qwen-code/blob/main/packages/sdk-typescript/README.md)
+- [ACP ブリッジ](https://github.com/QwenLM/qwen-code/blob/main/packages/acp-bridge/README.md)
 - [チャネルプラグイン開発者ガイド](./channel-plugins.md)
 - [ツール開発](./tools/introduction.md)
 - [統合テスト](./development/integration-tests.md)

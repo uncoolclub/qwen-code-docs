@@ -145,7 +145,7 @@ Seine Hauptverantwortlichkeiten sind:
 
 Die Bridge kann einen echten `qwen --acp`-Kindprozess in der Produktion oder
 einen In-Memory-Channel in Tests verwenden. Siehe das
-[`@qwen-code/acp-bridge` README](../../packages/acp-bridge/README.md) für seine
+[`@qwen-code/acp-bridge` README](https://github.com/QwenLM/qwen-code/blob/main/packages/acp-bridge/README.md) für seine
 öffentlichen Einstiegspunkte.
 
 ### SDK- und UI-Adapter
@@ -231,8 +231,8 @@ bleibt Eigentümer der Live-Agent-Ausführung.
 
 - [Daemon-Entwicklerdokumentation](./daemon/00-index.md)
 - [`qwen serve` HTTP-Protokoll](./qwen-serve-protocol.md)
-- [TypeScript SDK](../../packages/sdk-typescript/README.md)
-- [ACP-Bridge](../../packages/acp-bridge/README.md)
+- [TypeScript SDK](https://github.com/QwenLM/qwen-code/blob/main/packages/sdk-typescript/README.md)
+- [ACP-Bridge](https://github.com/QwenLM/qwen-code/blob/main/packages/acp-bridge/README.md)
 - [Channel-Plugin-Entwicklerguide](./channel-plugins.md)
 - [Tool-Entwicklung](./tools/introduction.md)
 - [Integrationstests](./development/integration-tests.md)

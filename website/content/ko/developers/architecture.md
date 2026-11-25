@@ -112,7 +112,7 @@ flowchart TB
 - 제한된 세션 이벤트 스트림을 발행합니다.
 - 호스트에 워크스페이스 파일시스템 인터페이스를 제공합니다.
 
-브리지는 프로덕션에서 실제 `qwen --acp` 자식 프로세스를 사용하거나 테스트에서 인메모리 채널을 사용할 수 있습니다. 공개 진입점에 대해서는 [`@qwen-code/acp-bridge` README](../../packages/acp-bridge/README.md)를 참조하세요.
+브리지는 프로덕션에서 실제 `qwen --acp` 자식 프로세스를 사용하거나 테스트에서 인메모리 채널을 사용할 수 있습니다. 공개 진입점에 대해서는 [`@qwen-code/acp-bridge` README](https://github.com/QwenLM/qwen-code/blob/main/packages/acp-bridge/README.md)를 참조하세요.
 
 ### SDK 및 UI 어댑터
 
@@ -165,8 +165,8 @@ CLI는 런타임을 구성하기 전에 커맨드라인 인자, 환경 변수, �
 
 - [데몬 개발자 문서](./daemon/00-index.md)
 - [`qwen serve` HTTP 프로토콜](./qwen-serve-protocol.md)
-- [TypeScript SDK](../../packages/sdk-typescript/README.md)
-- [ACP 브리지](../../packages/acp-bridge/README.md)
+- [TypeScript SDK](https://github.com/QwenLM/qwen-code/blob/main/packages/sdk-typescript/README.md)
+- [ACP 브리지](https://github.com/QwenLM/qwen-code/blob/main/packages/acp-bridge/README.md)
 - [채널 플러그인 개발자 가이드](./channel-plugins.md)
 - [도구 개발](./tools/introduction.md)
 - [통합 테스트](./development/integration-tests.md)

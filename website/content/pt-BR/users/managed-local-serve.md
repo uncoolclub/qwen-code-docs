@@ -251,5 +251,5 @@ assets nem contorna o ambiente de lançamento de produção.
 
 Consulte o [design](https://github.com/QwenLM/qwen-code/blob/main/docs/design/2026-10-20-managed-local-serve.md) bilíngue para
 limites de propriedade e critérios de validação, e a
-[referência do servidor Java](../../packages/managed-agent-server/README.md) para
+[referência do servidor Java](https://github.com/QwenLM/qwen-code/blob/main/packages/managed-agent-server/README.md) para
 implantações MySQL orientadas a operadores.

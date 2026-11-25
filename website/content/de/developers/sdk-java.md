@@ -383,4 +383,4 @@ A: Ja, verwende die `setEnv()`-Methode in `TransportOptions`, um Umgebungsvariab
 
 ## Lizenz
 
-Apache-2.0 - siehe [LICENSE](../../LICENSE) für Details.
+Apache-2.0 - siehe [LICENSE](https://github.com/QwenLM/qwen-code/blob/main/LICENSE) für Details.

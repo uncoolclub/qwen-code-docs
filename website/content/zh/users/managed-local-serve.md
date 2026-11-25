@@ -248,5 +248,5 @@ SDK 作为独立的用户依赖解析：可执行服务器 JAR 包含其 Java
 
 请参阅双语[设计文档](https://github.com/QwenLM/qwen-code/blob/main/docs/design/2026-10-20-managed-local-serve.md)了解
 所有权边界和验证标准，以及
-[Java 服务器参考](../../packages/managed-agent-server/README.md)了解
+[Java 服务器参考](https://github.com/QwenLM/qwen-code/blob/main/packages/managed-agent-server/README.md)了解
 面向运维的 MySQL 部署。

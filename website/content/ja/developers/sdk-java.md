@@ -381,4 +381,4 @@ A: はい、`TransportOptions` の `setEnv()` メソッドを使用して、環�
 
 ## ライセンス
 
-Apache-2.0 - 詳細は [LICENSE](../../LICENSE) を参照してください。
+Apache-2.0 - 詳細は [LICENSE](https://github.com/QwenLM/qwen-code/blob/main/LICENSE) を参照してください。

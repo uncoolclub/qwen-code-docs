@@ -34,4 +34,4 @@ Pass Rate et pass @3 ont des valeurs identiques dans ces résultats.
 | Limites contexte / sortie | `context_1m=true`, `model_context_length=1,000,000`, `max_tokens=64,000`, `model_max_tokens=65,535` |
 | Limites du harness      | `max_iterations=500`, `runtime_timeout_sec=7,200`, `agent_timeout_multiplier=3.0`                     |
 
-[Retour au README](../README.md#qwen-code-evaluation)
+[Retour au README](https://github.com/QwenLM/qwen-code/blob/main/README.md#qwen-code-evaluation)

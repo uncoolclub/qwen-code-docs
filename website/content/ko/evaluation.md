@@ -31,4 +31,4 @@
 | Context / Output Limits | `context_1m=true`, `model_context_length=1,000,000`, `max_tokens=64,000`, `model_max_tokens=65,535` |
 | Harness Limits          | `max_iterations=500`, `runtime_timeout_sec=7,200`, `agent_timeout_multiplier=3.0`                   |
 
-[README로 돌아가기](../README.md#qwen-code-evaluation)
+[README로 돌아가기](https://github.com/QwenLM/qwen-code/blob/main/README.md#qwen-code-evaluation)

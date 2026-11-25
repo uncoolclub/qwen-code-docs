@@ -3,7 +3,7 @@
 
 Estes arquivos descrevem o banco de dados aposentado de 63 tabelas no commit `18f80f56666a347a2b67b2ef98099cc58356b253` de origem. Eles são referências históricas e estão fora dos classpaths de runtime e de teste. As migrações Java arquivadas e as witnesses de upgrade não são executadas pelo novo ambiente.
 
-O único baseline ativo é [`V1__managed_schema.sql`](../../../packages/managed-agent-server/src/main/resources/db/managed-schema/V1__managed_schema.sql). O Managed Server e o Runtime Broker consomem esse mesmo recurso versionado e exigem um banco de dados vazio ou um baseline completo de 32 tabelas estruturalmente verificado. Um catálogo legado, parcial, estrangeiro ou apenas de histórico é rejeitado antes que as escritas de inicialização ocorram. A reinicialização valida o catálogo; ela não faz backfill nem reparo.
+O único baseline ativo é [`V1__managed_schema.sql`](https://github.com/QwenLM/qwen-code/blob/main/packages/managed-agent-server/src/main/resources/db/managed-schema/V1__managed_schema.sql). O Managed Server e o Runtime Broker consomem esse mesmo recurso versionado e exigem um banco de dados vazio ou um baseline completo de 32 tabelas estruturalmente verificado. Um catálogo legado, parcial, estrangeiro ou apenas de histórico é rejeitado antes que as escritas de inicialização ocorram. A reinicialização valida o catálogo; ela não faz backfill nem reparo.
 
 Não há migração de dados antigos nem upgrade in-place. Mantenha o ambiente e o banco de dados antigos para leituras históricas, interrompa novas admissões nele e liquide o trabalho em andamento antes do cutover, e crie novas Sessions apenas no novo ambiente. Um rollback após a existência de dados novos deve preservar e servir esses registros a partir do novo banco de dados.
 

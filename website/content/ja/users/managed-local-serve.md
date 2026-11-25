@@ -261,4 +261,4 @@ SDK を別のユーザー依存関係として解決しません。実行可能�
 
 所有権境界と検証基準については、バイリンガルの[設計](https://github.com/QwenLM/qwen-code/blob/main/docs/design/2026-10-20-managed-local-serve.md)を
 参照してください。オペレーター向けの MySQL デプロイメントについては
-[Java サーバーリファレンス](../../packages/managed-agent-server/README.md)を参照してください。
+[Java サーバーリファレンス](https://github.com/QwenLM/qwen-code/blob/main/packages/managed-agent-server/README.md)を参照してください。

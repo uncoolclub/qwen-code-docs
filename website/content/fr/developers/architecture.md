@@ -115,7 +115,7 @@ Le package core ne décide pas comment les résultats sont affichés ni comment 
 - fournir une interface filesystem du workspace à l'hôte.
 
 Le bridge peut utiliser un véritable processus enfant `qwen --acp` en production ou un canal en mémoire dans les tests. Consultez le
-[README `@qwen-code/acp-bridge`](../../packages/acp-bridge/README.md) pour ses points d'entrée publics.
+[README `@qwen-code/acp-bridge`](https://github.com/QwenLM/qwen-code/blob/main/packages/acp-bridge/README.md) pour ses points d'entrée publics.
 
 ### SDK et adaptateurs UI
 
@@ -169,8 +169,8 @@ Les sessions directes persistent leur historique et leurs métadonnées via des 
 
 - [Documentation développeur du démon](./daemon/00-index.md)
 - [Protocole HTTP `qwen serve`](./qwen-serve-protocol.md)
-- [SDK TypeScript](../../packages/sdk-typescript/README.md)
-- [Bridge ACP](../../packages/acp-bridge/README.md)
+- [SDK TypeScript](https://github.com/QwenLM/qwen-code/blob/main/packages/sdk-typescript/README.md)
+- [Bridge ACP](https://github.com/QwenLM/qwen-code/blob/main/packages/acp-bridge/README.md)
 - [Guide développeur des plugins de canal](./channel-plugins.md)
 - [Développement d'outils](./tools/introduction.md)
 - [Tests d'intégration](./development/integration-tests.md)

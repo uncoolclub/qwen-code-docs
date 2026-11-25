@@ -385,4 +385,4 @@ API требует qwen-code 0.5.0 или выше.
 
 ## Лицензия
 
-Apache-2.0 — подробности см. в [LICENSE](../../LICENSE).
+Apache-2.0 — подробности см. в [LICENSE](https://github.com/QwenLM/qwen-code/blob/main/LICENSE).
