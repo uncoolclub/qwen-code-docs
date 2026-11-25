@@ -395,17 +395,25 @@ function linkImagesOutsideDocs(text, rel) {
   );
 }
 
-// Excluded pages (design docs, plans, ...) are never mirrored, so a link to one
-// 404s on the site: point it at the page upstream instead.
-function linkExcludedPages(text, rel) {
+// path.posix.join normalizes "../.." to "..", which has no trailing slash.
+const leavesDir = (rel) => rel === ".." || rel.startsWith("../");
+
+// Excluded pages (design docs, plans, ...) and files outside docs/ (package
+// READMEs, LICENSE) are never mirrored, so a link to one 404s on the site:
+// point it at the file upstream instead.
+function linkUnmirroredFiles(text, rel) {
   const blob = `${OPTS.repo.replace(/\.git$/, "")}/blob/${OPTS.branch}`;
   return mapOutsideFences(text, (line) =>
     line.replace(
       /((?<!!)\[[^\]]*\]\()(\.[^)\s#]*)(#[^)\s]*)?/g,
       (m, open, target, anchor = "") => {
         const docsRel = path.posix.join(path.posix.dirname(rel), target);
-        if (docsRel.startsWith("../") || !isExcluded(docsRel)) return m;
-        return `${open}${blob}/${OPTS.docsPath}/${docsRel}${anchor}`;
+        if (!leavesDir(docsRel) && !isExcluded(docsRel)) return m;
+        const repoRel = path.posix.join(OPTS.docsPath, docsRel);
+        // The repository root itself, or anything above it, has no file to link.
+        return repoRel === "." || leavesDir(repoRel)
+          ? m
+          : `${open}${blob}/${repoRel}${anchor}`;
       }
     )
   );
@@ -546,7 +554,7 @@ async function cmdSyncEn() {
     // upstreamDocs() indexes .md only; assets are mirrored below.
     const dest = path.join(enDir, relInContent(f));
     const srcPath = path.join(OPTS.tempDir, f);
-    const normalized = linkExcludedPages(
+    const normalized = linkUnmirroredFiles(
       dropLocaleSwitcher(
         linkImagesOutsideDocs(
           normalizeRelativeLinks(fs.readFileSync(srcPath, "utf8")),

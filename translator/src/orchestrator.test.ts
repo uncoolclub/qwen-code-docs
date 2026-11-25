@@ -648,12 +648,13 @@ test("sync-en links images outside docs/ to the upstream file", () => {
 
     assert.equal(result.status, 0, result.stdout + result.stderr);
     const chart = `${path.join(root, "upstream")}/raw/main/.github/assets/chart.svg`;
-    // Images inside docs/, plain links, fenced examples, and paths that leave
-    // the repository keep their target.
+    const readme = `${path.join(root, "upstream")}/blob/main/README.md`;
+    // Images inside docs/, fenced examples, and paths that leave the
+    // repository keep their target. Plain links outside docs/ go to blob/.
     assert.equal(
       fs.readFileSync(path.join(contentDir, "en", "evaluation.md"), "utf8"),
       `![chart](${chart})\n` +
-        "![local](./assets/local.png) [readme](../README.md)\n" +
+        `![local](./assets/local.png) [readme](${readme})\n` +
         "```md\n![chart](../.github/assets/chart.svg)\n```\n"
     );
     assert.equal(
@@ -721,6 +722,63 @@ test("sync-en links pages excluded from the site to the upstream file", () => {
       `See the [design doc](${blob}/design/review.md#trust-model).\n` +
         "[batch](./batch.md) ![chart](../../design/chart.png)\n" +
         "```md\n[design doc](../../design/review.md)\n```\n"
+    );
+  } finally {
+    fs.rmSync(root, { recursive: true, force: true });
+  }
+});
+
+test("sync-en links files outside docs/ to the upstream file", () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), "qwen-orchestrator-test-"));
+  const upstream = path.join(root, "upstream.git");
+  const site = path.join(root, "website");
+  const contentDir = path.join(site, "content");
+
+  try {
+    fs.mkdirSync(path.join(upstream, "docs", "users"), { recursive: true });
+    fs.writeFileSync(
+      path.join(upstream, "docs", "users", "serve.md"),
+      "See the [server README](../../packages/server/README.md#usage).\n" +
+        "[License](../../LICENSE) [beyond the repo](../../../elsewhere.md)\n" +
+        "[above the root](../../..)\n"
+    );
+    const git = (...args: string[]) =>
+      execFileSync("git", ["-C", upstream, ...args], { stdio: "ignore" });
+    git("init", "-q", "-b", "main");
+    git("add", ".");
+    git("-c", "user.name=t", "-c", "user.email=t@t", "commit", "-q", "-m", "docs");
+
+    fs.mkdirSync(site, { recursive: true });
+    fs.writeFileSync(
+      path.join(site, "translation.config.json"),
+      JSON.stringify({ targetLanguages: [], excludeFromTranslation: [] })
+    );
+
+    const result = spawnSync(
+      process.execPath,
+      [
+        orchestrator,
+        "sync-en",
+        "--repo",
+        upstream,
+        "--temp-dir",
+        path.join(root, "clone"),
+        "--content-dir",
+        contentDir,
+        "--baseline",
+        path.join(site, "last-sync.json"),
+      ],
+      { encoding: "utf8" }
+    );
+
+    assert.equal(result.status, 0, result.stdout + result.stderr);
+    const blob = `${path.join(root, "upstream")}/blob/main`;
+    // A target above the repository root has no upstream file to link to.
+    assert.equal(
+      fs.readFileSync(path.join(contentDir, "en", "users", "serve.md"), "utf8"),
+      `See the [server README](${blob}/packages/server/README.md#usage).\n` +
+        `[License](${blob}/LICENSE) [beyond the repo](../../../elsewhere.md)\n` +
+        "[above the root](../../..)\n"
     );
   } finally {
     fs.rmSync(root, { recursive: true, force: true });
